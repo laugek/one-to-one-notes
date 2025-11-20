@@ -1,0 +1,46 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: FastAPI (api.py)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/app/api.py",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/app"
+            },
+            "args": [
+                "run",
+                "--host", "127.0.0.1",
+                "--port", "8000"
+            ],
+            "module": "uvicorn"
+        },
+        {
+            "name": "Python: Dash App (dash_app.py)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/app/dash_app.py",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/app"
+            }
+        },
+        {
+            "name": "Python: Generate Test Data",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/app/generate_test_data.py",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/app"
+            }
+        }
+    ]
+}

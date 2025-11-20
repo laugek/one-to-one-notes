@@ -1,0 +1,16 @@
+[project]
+name = "one-to-one-notes"
+version = "0.1.0"
+description = "A tool for taking notes in one-to-ones"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dash>=3.1.0",
+    "dash-bootstrap-components>=2.0.3",
+    "dash-table>=5.0.0",
+    "fastapi>=0.115.14",
+    "google-auth>=2.40.3",
+    "gspread>=6.2.1",
+    "requests>=2.32.4",
+    "uvicorn>=0.35.0",
+]
