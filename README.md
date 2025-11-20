@@ -1,13 +1,15 @@
 # One-to-One Notes — Engineering Manager Toolkit
 
-Lightweight one-to-one notes and actions tracker built with Dash (frontend) and FastAPI (backend), using Google Sheets as the datastore.
+After some experience as an Engineering Manager, I've started building small tools for things that bother me in my daily life. This is the first one, trying to address the issue of making efficient notes while talking to people. 
 
-This repository is a POC for a manager-focused 1:1 note-taking tool with features for:
+This is a lightweight one-to-one notes and actions tracker built with Dash (frontend) and FastAPI (backend), using Google Sheets as the datastore.
+Example features:
 
-- Global talking points shared across upcoming meetings
-- Persistent meeting notes per person
+- I have a generic discussion point for all upcomming one-to-one talks. Global talking points shared across upcoming meetings.
+- Persistent meeting notes per person.
+- Person A gives Kudos to Person B. Easy way of added a note to bring this to Person B the next time. 
 - Actions tracking (description, responsible, deadline, status) stored in Google Sheets
-- Simple Dash UI for creating and managing notes and actions
+- Simple Dash UI. 
 
 ## Architecture
 
@@ -111,10 +113,6 @@ Use the "Run and Debug" panel in VS Code to start either service and set breakpo
 - `app/dash_app.py` — Dash frontend
 - `app/sheets_config.py` — Sheets and credentials configuration
 - `app/generate_test_data.py` — Utility to bootstrap example data
-
-## Contributing
-
-This is a small POC—feel free to open issues or PRs for fixes and features.
 
 ## License
 
